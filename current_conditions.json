@@ -1,10 +1,10 @@
 {
   "station_id": "KHYA",
   "location_name": "Hyannis Area",
-  "temperature_f": 55,
-  "wind_direction": "SSE",
-  "wind_speed_mph": 21,
-  "wind_gust_mph": 33,
+  "temperature_f": 58,
+  "wind_direction": "S",
+  "wind_speed_mph": 16,
+  "wind_gust_mph": 39,
   "condition": "rain",
-  "observed_at": "2026-12-24T21:55:00+00:00"
+  "observed_at": "2026-12-25T01:56:00+00:00"
 }
